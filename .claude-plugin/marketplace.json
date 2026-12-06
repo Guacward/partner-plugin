@@ -1,0 +1,13 @@
+{
+  "name": "partner-local",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "partner",
+      "source": "./plugins/partner",
+      "description": "A coding partner that pushes back, proposes alternatives, and keeps a decision log."
+    }
+  ]
+}

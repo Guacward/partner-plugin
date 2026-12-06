@@ -1,0 +1,8 @@
+{
+  "name": "partner",
+  "version": "0.1.2",
+  "description": "A coding partner that pushes back, proposes alternatives, and keeps a decision log in docs/decisions.md.",
+  "author": {
+    "name": "local"
+  }
+}
